@@ -1,0 +1,3 @@
+7-1: Had to create a number of equally sized subnets on /24 network. Subnetwork, lower host, higher host, and broadcast addresses were calculated. 
+
+7-2: Now subnet design used in 7-1 was to be implemented using packet tracer. I had to assign the proper IPs and masks onto a router and the PCs and connect a switch to the router, and the PCs to the switch using copper cables. Eng PC2 was successful on pinging Mktg PC1, and Acctg PC1 was successful on pinging Sec PC2. 
