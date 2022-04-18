@@ -1,0 +1,3 @@
+8-1: Objectives were to test network connectivity using ping, trace a route using windows tracert, and compare the traceroute results. I needed to ping different domains that were located in different areas of the world and test if I was able to ping them or not and what the average times were for each domain. Africa took the longest (299ms) while Europe responded the fastest (98ms). The further the location is, the worse the ping will be. Tracert was also ran to analyze www.wikipedia.org and record addresses at a specific amount of hops, the internet service provider for the computer sending the Tracert and the IP address of the target/destination of the tracert. 
+Traceroute which uses a web interface was used and compared to tracert. 
+
